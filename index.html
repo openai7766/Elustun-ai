@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELESTUN AI</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  background:#09090d;
+  color:#fff;
+  font-family:Arial,sans-serif;
+  min-height:100vh;
+}
+header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:22px 7%;
+  border-bottom:1px solid #22222c;
+}
+.logo{font-size:25px;font-weight:800;letter-spacing:2px}
+.logo span{color:#9875ff}
+nav a{color:#aaa;text-decoration:none;margin-left:20px;font-size:14px}
+main{text-align:center;padding:100px 20px 50px}
+.tag{
+  display:inline-block;
+  border:1px solid #42356b;
+  color:#bca8ff;
+  padding:9px 16px;
+  border-radius:30px;
+  font-size:12px;
+}
+h1{
+  font-size:clamp(42px,8vw,76px);
+  margin:28px 0 15px;
+  letter-spacing:-3px;
+}
+h1 span{
+  background:linear-gradient(90deg,#a78bfa,#60a5fa);
+  -webkit-background-clip:text;
+  color:transparent;
+}
+.sub{color:#9999aa;font-size:16px;line-height:1.7}
+.search{
+  max-width:650px;
+  margin:38px auto;
+  display:flex;
+  background:#171720;
+  border:1px solid #343444;
+  border-radius:15px;
+  padding:9px;
+}
+.search input{
+  flex:1;min-width:0;background:none;border:0;
+  outline:none;color:white;padding:12px;font-size:15px;
+}
+.search button{
+  background:#9474ff;color:white;border:0;
+  border-radius:10px;padding:13px 20px;
+  font-weight:bold;
+}
+h2{font-size:19px;margin:55px 0 20px}
+.cards{
+  max-width:850px;margin:auto;
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+.card{
+  background:#14141d;border:1px solid #292936;
+  border-radius:15px;padding:25px;text-align:left;
+}
+.card .symbol{font-size:25px;color:#a78bfa}
+.card h3{margin:15px 0 9px}
+.card p{color:#9999aa;font-size:13px;line-height:1.6}
+footer{padding:55px 20px 25px;text-align:center;color:#666;font-size:12px}
+@media(max-width:600px){
+ nav a{margin-left:9px;font-size:12px}
+ .cards{grid-template-columns:1fr}
+ main{padding-top:75px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">ELESTUN<span> AI</span></div>
+ <nav>
+  <a href="#">Home</a>
+  <a href="#tools">Tools</a>
+ </nav>
+</header>
+<main>
+ <div class="tag">THE FUTURE OF INTELLIGENCE</div>
+ <h1>Think Beyond<br><span>Limits.</span></h1>
+ <p class="sub">
+  One platform. Infinite possibilities.<br>
+  Discover a new way to think, create and explore.
+ </p>
+ <div class="search">
+  <input id="question" placeholder="Ask anything...">
+  <button onclick="ask()">Explore</button>
+ </div>
+ <p id="message" style="color:#aaa;font-size:13px"></p>
+ <h2 id="tools">Explore ELESTUN</h2>
+ <div class="cards">
+  <div class="card">
+   <div class="symbol">✦</div>
+   <h3>AI Chat</h3>
+   <p>Ask questions and explore ideas with AI.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">◈</div>
+   <h3>AI Images</h3>
+   <p>Turn your imagination into visual creations.</p>
+  </div>
+  <div class="card">
+   <div class="symbol">◇</div>
+   <h3>AI Logos</h3>
+   <p>Discover creative logo concepts.</p>
+  </div>
+ </div>
+</main>
+<footer>© 2026 ELESTUN AI. Built for possibilities.</footer>
+<script>
+function ask(){
+ const q=document.getElementById("question").value.trim();
+ document.getElementById("message").textContent=
+ q ? "AI connection will be added in a future step." : "Please enter a question first.";
+}
+</script>
+</body>
+</html>
